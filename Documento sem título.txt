@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fanatismo Feminino e Masculino</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+
+        .fonte {
+            margin-top: 30px;
+            font-size: 0.95rem;
+        }
+
+
+        a {
+            color: #0066cc;
+        }
+    </style>
+</head>
+<body>
+
+
+    <h1>Por que o homem pode ser fanático por algo, mas quando é a mulher que é fanática por algo é ridicularizada?</h1>
+
+
+    <p>
+        Desde crianças, nós mulheres fomos ensinadas que tudo o que nós fazemos é
+        fútil. Se alguma menina é fã de uma cantora e coleciona coisas sobre ela,
+        ela é infantil, básica, exagerada.
+    </p>
+
+
+    <p>
+        Agora, se um menino é fã de um jogador de futebol e compra camisas dele,
+        assiste todos os jogos, é normal.
+    </p>
+
+
+    <p>
+        Nós crescemos em uma sociedade muito machista, onde ridicularizam hobbies
+        que mulheres gostam e vanglorizam os hobbies de homens. Um exemplo muito
+        bom disso é o futebol. Enquanto os homens se maquiam, brigam em torcidas
+        organizadas, são violentos e xingam de tudo, isso é considerado “normal”
+        pelo simples fato de serem homens. Agora, se uma mulher chora por um show
+        da cantora que ela gosta, ou se arruma para assistir a um filme no cinema
+        (como Barbie ou O Diabo Veste Prada 2), ela é considerada “exagerada” ou
+        “sem personalidade”.
+    </p>
+
+
+    <p>
+        Quando falamos sobre o que é considerado sério, importante ou culturalmente
+        relevante, a sociedade raramente está avaliando o interesse em si, mas,
+        na maioria dos casos, quem está por trás dele. Futebol, quadrinhos,
+        automobilismo, tecnologia e filmes de super-heróis são hobbies amplamente
+        associados ao universo masculino. Por isso, são legitimados como interesses
+        profundos, identitários e até intelectuais.
+    </p>
+
+
+    <p>
+        Já paixões marcadas como femininas, como fandoms musicais, moda,
+        literatura romântica, estética ou skincare, são frequentemente taxadas
+        de “fúteis”, “exageradas” ou “sem profundidade”. A diferença não está na
+        intensidade da paixão, mas no valor simbólico atribuído a ela.
+    </p>
+
+
+    <p>
+        Na cultura pop, a figura da “fangirl” é um alvo constante de piadas.
+        Meninas chorando em shows, colecionando fotos, criando fanfics ou se
+        mobilizando para votar em prêmios online são descritas como emocionais
+        demais, iludidas ou incapazes de “separar a fantasia da realidade”.
+    </p>
+
+
+    <p>
+        Com isso tudo, as pessoas precisam deixar de lado esse preconceito de que
+        tudo o que nós mulheres fazemos é “sem sentido” ou “fútil”, pois a maioria
+        das coisas que fazemos ocorre sem agressividade, sem xingamentos e muito
+        menos brigas sem sentido algum.
+    </p>
+
+
+    <div class="fonte">
+        <strong>Fonte:</strong><br>
+        <a href="https://www.metropoles.com/colunas/claudia-meireles/fanatismo-masculino-e-paixao-mas-o-feminino-e-exagero-e-futilidade" target="_blank">
+            Metrópoles – Fanatismo masculino é paixão, mas o feminino é exagero e futilidade
+        </a>
+    </div>
+
+
+</body>
+</html>
+
